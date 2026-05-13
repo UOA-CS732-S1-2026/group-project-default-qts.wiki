@@ -22,7 +22,7 @@
 
 ### Discussion Notes
 
-- **Vincent** demoed working `/api/auth/register` and `/api/auth/login` endpoints via Insomnia
+- **Vincent** demoed working `/api/auth/register` and `/api/auth/login` endpoints via Postman
   - User schema includes: `email`, `password` (bcrypt hashed), `coins` (default 50), `role` (user/admin)
   - JWT signed with `JWT_SECRET` from `.env`, 7-day expiry
   - JWT middleware (`authMiddleware.js`) protects all non-auth routes
