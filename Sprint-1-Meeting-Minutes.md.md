@@ -1,7 +1,7 @@
 # Sprint 1 Meeting Minutes - Planning & Scope Definition
 
 **Sprint Duration:** 23 March - 29 March 2026  
-**Sprint Goal:** Align on project scope, finalise tech stack, set up project infrastructure, and assign roles.
+**Sprint Goal:** Align on project scope, finalise tech stack, set up project infrastructure, and define frontend/backend working groups.
 
 ---
 
@@ -67,7 +67,7 @@
   - Virtual store & inventory
   - Community tasks (SystemTask & P2P)
 - **Stretch goals:** Redis caching, dispute system
-- Roles assigned 
+- Development responsibilities were grouped into a Frontend Group and a Backend Group, while integration, testing, and final bug fixing remained shared responsibilities.
 - **Decision:** Two meetings per week - mid-week check-in (Tue/Wed) and end-of-week review (Thu/Fri)
 - The team agreed to organise development work into a Frontend Group and a Backend Group, with shared responsibility for integration, testing, and final bug fixing.
 
