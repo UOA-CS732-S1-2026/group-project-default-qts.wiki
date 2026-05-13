@@ -22,7 +22,7 @@
 
 ### Discussion Notes
 
-**Deployment Plan (Yang):**
+**Deployment Plan (Aidil):**
 - **Frontend → Vercel:**
   - Connect GitHub repo to Vercel; set root directory to `frontend/`
   - Build command: `npm run build`; output directory: `dist/`
@@ -33,7 +33,7 @@
   - Environment variables: `MONGO_URI`, `JWT_SECRET`, `REDIS_URL`, `PORT=5001`
   - Free tier: spins down after 15 min inactivity (~30s cold start)
 - **Redis Cloud:**
-  - Already provisioned in Sprint 6; `REDIS_URL` pointing to Redis Cloud instance in production
+  - `REDIS_URL` pointing to Redis Cloud instance in production
 
 **Environment Variable Audit:**
 - All secrets confirmed in Render and Vercel dashboards - no secrets in codebase
@@ -41,12 +41,12 @@
 - `npm run seed` must be run once against the production Atlas DB - Yang to run after Render deploy
 
 **Final Bug List:**
-| Bug | Severity | Owner | Status |
+| Bug | Owner | Status |
 |---|---|---|---|
-| Pet state resets to `normal` on page hard refresh | Medium | Aidil | ✅ Fixed |
-| Coin balance sometimes shows stale value after Pomodoro | Low | Manu | ✅ Fixed |
-| P2P task list doesn't paginate (performance for large sets) | Low | Yang | ✅ Fixed |
-| Mobile layout issue | Low | Tao | ✅ Fixed |
+| Pet state resets to `normal` on page hard refresh | Aidil | ✅ Fixed |
+| Coin balance sometimes shows stale value after Pomodoro | Manu | ✅ Fixed |
+| P2P task list doesn't paginate (performance for large sets) | Yang | ✅ Fixed |
+| Mobile layout issue | Tao | ✅ Fixed |
 
 **Submission Checklist Reviewed:**
 - ✅ Working deployed app (Vercel + Render)
@@ -54,29 +54,28 @@
 - ✅ Wiki with meeting minutes and task breakdown
 - ✅ Automated tests with passing results
 - ✅ Git history showing contributions from all 6 members
-- 🔄 Final README polish
+- ✅ Final README polish
 
 ### Action Items
 
 | Action | Owner | Due |
 |---|---|---|
-| Deploy frontend to Vercel | Yang | 13 May |
-| Deploy backend to Render | Yang | 13 May |
-| Run `npm run seed` against production MongoDB Atlas | Yang | 13 May |
-| Fix pet state hard refresh bug | Aidil | 14 May |
-| Fix coin balance stale value after Pomodoro | Manu | 14 May |
-| Fix mobile layout at 768px breakpoint | Aidil | 14 May |
-| Final README update (add load test results, deployment links) | Manu | 14 May |
-| Record demo video | All | 15 May |
-| Finalise Wiki (all meeting minutes) | Musa | 15 May |
+| Deploy frontend to Vercel | Aidil | 13 May |
+| Deploy backend to Render | Aidil | 13 May |
+| Run `npm run seed` against production MongoDB Atlas | Manu | 13 May |
+| Fix pet state hard refresh bug | Yang | 13 May |
+| Fix coin balance stale value after Pomodoro | Vincent | 13 May |
+| Fix mobile layout at 768px breakpoint | Tao | 13 May |
+| Final README update (add load test results, deployment links) | Musa | 13 May |
+| Finalise Wiki (all meeting minutes) | Musa | 13 May |
 
 ---
 
 ## Meeting 8.2 - Final Review & Project Submission
 
-**Date:** Thursday, 15 May 2026  
+**Date:** Wednesday, 13 May 2026  
 **Time:** 3:00 PM – 5:00 PM  
-**Location:** University of Auckland Library, Level 2  
+**Location:** University of Auckland Library  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** All (open discussion)  
 **Minutes Taken By:** Musa
@@ -97,7 +96,7 @@
 - All environment variables confirmed correct in both platforms ✅
 
 **Final Demo Walkthrough:**
-- Yang walked through the full user journey on the live deployed app:
+- All walked through the full user journey on the live deployed app:
   1. Register new user → login ✅
   2. Adopt first pet (Kiwi, Egg stage) ✅
   3. Browse store → buy food (Mongoose transaction debits coins) ✅
@@ -121,34 +120,3 @@
 | Coin balance stale after Pomodoro | ✅ Fixed |
 | Mobile layout issue | ✅ Fixed |
 | P2P task pagination | ✅ Fixed |
-
-**Final Retrospective - What We Learned:**
-
-| Category | Notes |
-|---|---|
-| 💡 Technical | Mongoose transactions are essential for any financial-like operation; Redis caching provided significant throughput improvements |
-| 💡 React | Context + custom hooks pattern scaled well across 6 team members without state management conflicts |
-| 💡 Collaboration | Two meetings per week kept the team aligned; the PR review process caught several auth bugs early |
-| ⚠️ Challenges | Free-tier Render cold starts are noticeable; Redis Cloud free tier has request limits |
-| 🌟 Proud of | The escrow dispute system is far beyond a typical student prototype; the pet animation system adds genuine delight |
-
-**Team Recognition:**
-- All 6 members contributed meaningfully to both frontend and backend layers
-- Git commit history reflects distributed, consistent contributions throughout the 8-week sprint cycle
-
-### Final Bug Fixes and Polish Based on Recent Commits
-
-| Area | Issue / Improvement | Evidence from Commit History | Status |
-|---|---|---|---|
-| Inventory UI | Inventory modal rendering issue on iOS / narrow screens | `fix ios rendering wrong inventory`, PR #113 / #114 | Fixed |
-| Inventory CSS cleanup | Removed obsolete `InventoryModalOldOne.css` after replacement CSS was confirmed | PR #115 | Fixed |
-| Random egg unlock rule | Prevented users from purchasing a new random egg before having a max-level / growth-ready pet | PR #109, `Fix the issue that user should not purchase new egg before one max-level-growthpoint pet` | Fixed |
-| Dashboard shortcuts | Adjusted tooltip appearance for store/inventory dashboard icons | `adjust the tooltip for dashboard shortcuts` | Fixed |
-| Redis documentation | Redis setup instructions and README documentation refined | `minor change in the redis setup`, `added redis instructions` | Updated |
-| Tests | Added more tests after frontend bug fixes | `Added more tests for the updated frontend after bug fix` | Updated |
-
----
-
-**🎉 GrowFriend v1.0.0 submitted. Well done, Team DefaultQTs!**
-
----
