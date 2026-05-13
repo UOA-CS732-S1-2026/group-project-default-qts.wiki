@@ -82,14 +82,14 @@
 
 ### Discussion Notes
 
-**P2P Task Demo (Yang):**
+**P2P Task Demo (Musa):**
 - Created a P2P task as User A → coins deducted and held in `TaskEscrow`
 - User B applied; User A approved → User B assigned
 - User B marked complete; User A approved → coins released to User B ✅
 - **Dispute path:** User A disputed after marking complete - task status set to `disputed`, escrow frozen ✅
 - **Issue:** `POST /p2p-tasks/:id/dispute` was missing auth middleware - hotfix applied by Vincent
 
-**SystemTask Demo (Yang):**
+**SystemTask Demo (Musa):**
 - Admin can create a SystemTask via `POST /admin/system-tasks`
 - Users browse open tasks on Community page; can apply with one click
 - Admin approves → coins awarded ✅
