@@ -67,11 +67,9 @@
   - Virtual store & inventory
   - Community tasks (SystemTask & P2P)
 - **Stretch goals:** Redis caching, dispute system, admin panel
-- Roles assigned (see Task Breakdown document)
+- Roles assigned 
 - **Decision:** Two meetings per week - mid-week check-in (Tue/Wed) and end-of-week review (Thu/Fri)
-- Vincent demonstrated GitHub Projects board setup
-- Agreed on branch naming convention: `feature/<name>`, `fix/<name>`, `test/<name>`
-- **Decision:** PRs require at least one reviewer approval before merging to `main`
+- The team agreed to organise development work into a Frontend Group and a Backend Group, with shared responsibility for integration, testing, and final bug fixing.
 
 ### Action Items
 
