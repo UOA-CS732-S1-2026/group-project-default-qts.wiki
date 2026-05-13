@@ -1,14 +1,14 @@
-# Sprint 2 Meeting Minutes — Project Skeleton & Environment Setup
+# Sprint 2 Meeting Minutes - Project Skeleton & Environment Setup
 
-**Sprint Duration:** 30 March – 5 April 2026  
+**Sprint Duration:** 30 March - 5 April 2026  
 **Sprint Goal:** Bootstrap both frontend and backend projects, establish shared development environment, and define the folder/component architecture.
 
 ---
 
-## Meeting 2.1 — Environment Setup Sync
+## Meeting 2.1 - Environment Setup Sync
 
 **Date:** Tuesday, 31 March 2026  
-**Time:** 3:00 PM – 4:00 PM  
+**Time:** 3:00 PM - 4:00 PM  
 **Location:** Discord Voice Channel  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** Vincent  
@@ -26,15 +26,15 @@
 - Vincent confirmed the **Express** server scaffold was pushed with a working `app.js` and health-check route `/api/health`
 - Tao confirmed MongoDB Atlas cluster is running; `.env.example` committed (no secrets)
 - Discussed folder structure for frontend:
-  - `src/components/` — reusable UI components
-  - `src/pages/` — top-level page components
-  - `src/context/` — React Context providers (Auth, Tasks, Pomodoro)
-  - `src/hooks/` — custom hooks
-  - `src/services/` — API fetch wrappers
-  - `src/utils/` — helper functions
+  - `src/components/` - reusable UI components
+  - `src/pages/` - top-level page components
+  - `src/context/` - React Context providers (Auth, Tasks, Pomodoro)
+  - `src/hooks/` - custom hooks
+  - `src/services/` - API fetch wrappers
+  - `src/utils/` - helper functions
 - **Decision:** Use **CSS Modules** alongside global CSS design tokens; avoid Tailwind
 - Agreed to use **Axios** in the frontend for API calls
-- **Issue raised:** Aidil noted that Framer Motion version must be pinned to avoid breaking changes — agreed to use `framer-motion@11`
+- **Issue raised:** Aidil noted that Framer Motion version must be pinned to avoid breaking changes - agreed to use `framer-motion@11`
 
 ### Action Items
 
@@ -47,10 +47,10 @@
 
 ---
 
-## Meeting 2.2 — Sprint 2 Review & Sprint 3 Planning
+## Meeting 2.2 - Sprint 2 Review & Sprint 3 Planning
 
 **Date:** Thursday, 2 April 2026  
-**Time:** 4:00 PM – 5:00 PM  
+**Time:** 4:00 PM - 5:00 PM  
 **Location:** Discord Voice Channel  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** Manu  
@@ -65,12 +65,12 @@
 ### Discussion Notes
 
 **Sprint 2 Progress:**
-- ✅ Vite React app bootstrapped with React Router — Manu
-- ✅ Express server with health check route — Vincent
-- ✅ MongoDB connection via Mongoose with `.env` config — Tao
-- ✅ Page stubs created (Landing, Dashboard, Profile, Focus) — Manu, Musa
-- ✅ Global CSS design tokens committed (warm earthy palette inspired by NZ native fauna) — Aidil
-- 🔄 ESLint config still in progress — Vincent (will complete today)
+- ✅ Vite React app bootstrapped with React Router - Manu
+- ✅ Express server with health check route - Vincent
+- ✅ MongoDB connection via Mongoose with `.env` config - Tao
+- ✅ Page stubs created (Landing, Dashboard, Profile, Focus) - Manu, Musa
+- ✅ Global CSS design tokens committed (warm earthy palette inspired by NZ native fauna) - Aidil
+- 🔄 ESLint config still in progress - Vincent (will complete today)
 
 **Sprint 3 Planning:**
 - Priority: get login/register working end-to-end before anything else
@@ -80,7 +80,7 @@
 - Tao to write seeder scripts for pet species and store items
 
 **Risks identified:**
-- JWT token expiry handling on frontend — Manu to add an Axios interceptor for 401 errors
+- JWT token expiry handling on frontend - Manu to add an Axios interceptor for 401 errors
 - Need to decide password hashing library: agreed on **bcrypt** (not bcryptjs, for Node.js native bindings)
 
 ### Action Items
