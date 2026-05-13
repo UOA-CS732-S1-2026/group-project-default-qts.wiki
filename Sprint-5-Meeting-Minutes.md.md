@@ -41,7 +41,7 @@
 - `TaskContext` to manage global task list; avoids prop-drilling
 - **Decision:** Task completion coin reward handled in backend to prevent client-side tampering
 
-**Coin Reward System():**
+**Coin Reward System(Vincent):**
 - Feed pet: no coins (costs coins via store purchase)
 - Complete personal task: +5 coins
 - Complete Pomodoro session: +10 coins
