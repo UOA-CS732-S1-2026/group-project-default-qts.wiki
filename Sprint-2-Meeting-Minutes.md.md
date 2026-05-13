@@ -49,11 +49,11 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Push `.env.example` files for frontend and backend | Backend Group | 1 Apr |
-| Configure basic linting and formatting rules | Backend Group | 1 Apr |
-| Implement React Router with page stubs for Landing, Dashboard, Profile, and Focus | Frontend Group | 3 Apr |
-| Build initial global CSS design tokens for colours, fonts, and spacing | Frontend Group | 3 Apr |
-| Confirm MongoDB Atlas connection works locally | Backend Group | 3 Apr |
+| Complete basic linting/formatting setup | Frontend + Backend Groups | 3 Apr |
+| Begin User Mongoose model and auth route planning | Backend Group | 5 Apr |
+| Sketch Login/Register page designs | Frontend Group | 5 Apr |
+| Draft seed data structure for pet species and store items | Backend Group | 5 Apr |
+| Prepare Sprint 3 task list for auth and dashboard integration | All members | 5 Apr |
 
 ---
 
@@ -107,7 +107,7 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Complete basic linting/formatting setup | Vincent | 3 Apr |
+| Complete basic linting/formatting setup | Frontend + Backend Groups | 3 Apr |
 | Begin User Mongoose model and auth route planning | Backend Group | 5 Apr |
 | Sketch Login/Register page designs | Frontend Group | 5 Apr |
 | Draft seed data structure for pet species and store items | Backend Group | 5 Apr |
