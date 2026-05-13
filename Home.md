@@ -23,12 +23,12 @@ Welcome to the official project wiki for **GrowFriend**, a gamified productivity
 
 | Name | UPI | Primary Role |
 |---|---|---|
-| Musyafa Muhammad (Musa) | mmuh470 | Focus Mode & Profile UI, Wiki Owner |
-| Aidil Muslim | amus790 | Pet, Store & Inventory UI, UI Consistency Owner |
-| Manu R | msri874 | Auth & Dashboard UI, README Owner |
-| Yang Wu | ywu329 | Focus Mode & Community APIs, Deployment Owner |
-| Vincent Chen | kche264 | Auth, User & Dashboard APIs, Git Workflow Coordinator |
-| Tao Zhang | tzha210 | Pet, Store & Inventory APIs, Testing Coordinator |
+| Musyafa Muhammad (Musa) | mmuh470 | Focus Mode & Profile UI |
+| Aidil Muslim | amus790 | Pet, Store & Inventory UI |
+| Manu R | msri874 | Auth & Dashboard UI |
+| Yang Wu | ywu329 | Focus Mode & Community APIs |
+| Vincent Chen | kche264 | Auth, User & Dashboard APIs |
+| Tao Zhang | tzha210 | Pet, Store & Inventory APIs |
 
 ---
 
