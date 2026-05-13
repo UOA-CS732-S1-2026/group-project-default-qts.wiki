@@ -39,6 +39,7 @@ The team held **two meetings per week** throughout the project:
 - **End-of-week review** (typically Thursday or Friday): sprint review, retrospective, next sprint planning
 
 All meetings were conducted via Discord voice channel or in-person at the University of Auckland library.
+Project ownership may be adjusted throughout the project depending on individual team members’ availability and schedules.
 
 ---
 
