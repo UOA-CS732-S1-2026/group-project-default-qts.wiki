@@ -50,7 +50,7 @@
 | Action | Owner | Due |
 |---|---|---|
 | Push `.env.example` files for frontend and backend | Backend Group | 1 Apr |
-| Configure basic linting and formatting rules | Vincent | 1 Apr |
+| Configure basic linting and formatting rules | Backend Group | 1 Apr |
 | Implement React Router with page stubs for Landing, Dashboard, Profile, and Focus | Frontend Group | 3 Apr |
 | Build initial global CSS design tokens for colours, fonts, and spacing | Frontend Group | 3 Apr |
 | Confirm MongoDB Atlas connection works locally | Backend Group | 3 Apr |
