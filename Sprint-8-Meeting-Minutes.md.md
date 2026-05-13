@@ -121,7 +121,7 @@
 | Pet state hard refresh bug | ✅ Fixed |
 | Coin balance stale after Pomodoro | ✅ Fixed |
 | Mobile layout at 768px | ✅ Fixed |
-| P2P task pagination | ⏳ Deferred |
+| P2P task pagination | ✅ Fixed |
 
 **Final Retrospective — What We Learned:**
 
