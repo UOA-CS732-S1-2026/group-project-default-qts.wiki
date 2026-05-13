@@ -28,20 +28,20 @@
 - Feeding applies growth/XP through `POST /api/pets/:id/feed`; evolution is manually triggered through `POST /api/pets/:id/evolve`.
 - `POST /pets/evolve` triggers stage transition when user is at the cap level
 
-**Focus Mode (Musa):**
+**Focus Mode (Yang):**
 - 25-minute Pomodoro timer in a full-screen Focus Mode page
 - Pet visually moves across a horizontal progress track as time elapses (percentage-based position)
 - On timer completion: trigger `POST /focus/complete` → awards 10 coins
 - **Decision:** Break mode (5 min) is optional; leave it for a stretch goal
 - Musa shared Figma sketch of Focus Mode - approved by team
 
-**Personal Tasks / MyTask (Manu + Vincent):**
+**Personal Tasks / MyTask (Musa+ Vincent):**
 - Simple CRUD: create task (title, dueDate, priority), mark complete, delete
 - On complete: award small coin amount (configurable, default 5 coins)
 - `TaskContext` to manage global task list; avoids prop-drilling
 - **Decision:** Task completion coin reward handled in backend to prevent client-side tampering
 
-**Coin Reward System:**
+**Coin Reward System():**
 - Feed pet: no coins (costs coins via store purchase)
 - Complete personal task: +5 coins
 - Complete Pomodoro session: +10 coins
