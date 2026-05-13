@@ -73,7 +73,7 @@
 - `StoreModal` shows item grid with price tags; clicking an item opens a purchase confirmation dialog
 - `InventoryModal` shows owned items; Aidil noted the current "Feed" button design - **raised question:** should feeding require a confirmation step?
   - **Decision:** Replace single-click feed button with double-click to feed (reduces accidental feeds) - to be implemented in a later sprint
-- Tao demoed all three API groups working in Insomnia; Mongoose transaction verified with Vincent
+- Tao demoed all three API groups working in Postman; Mongoose transaction verified with Vincent
 - **Integration issue found:** Frontend `services/petService.js` was sending wrong endpoint path (`/pet/active` vs `/pets/active`)
   - Fixed immediately during meeting
 
