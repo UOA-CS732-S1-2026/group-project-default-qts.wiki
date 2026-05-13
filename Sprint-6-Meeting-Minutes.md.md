@@ -1,11 +1,11 @@
-# Sprint 6 Meeting Minutes — Community Features
+# Sprint 6 Meeting Minutes - Community Features
 
 **Sprint Duration:** 27 April – 3 May 2026  
 **Sprint Goal:** Deliver the community task system (SystemTask + P2P with escrow + dispute), and integrate Redis caching for performance.
 
 ---
 
-## Meeting 6.1 — P2P Escrow Design Review
+## Meeting 6.1 - P2P Escrow Design Review
 
 **Date:** Tuesday, 28 April 2026  
 **Time:** 3:00 PM – 4:30 PM  
@@ -65,7 +65,7 @@
 
 ---
 
-## Meeting 6.2 — Community Features Demo & Caching Benchmark
+## Meeting 6.2 - Community Features Demo & Caching Benchmark
 
 **Date:** Friday, 1 May 2026  
 **Time:** 2:00 PM – 4:00 PM  
@@ -86,8 +86,8 @@
 - Created a P2P task as User A → coins deducted and held in `TaskEscrow`
 - User B applied; User A approved → User B assigned
 - User B marked complete; User A approved → coins released to User B ✅
-- **Dispute path:** User A disputed after marking complete — task status set to `disputed`, escrow frozen ✅
-- **Issue:** `POST /p2p-tasks/:id/dispute` was missing auth middleware — hotfix applied by Vincent
+- **Dispute path:** User A disputed after marking complete - task status set to `disputed`, escrow frozen ✅
+- **Issue:** `POST /p2p-tasks/:id/dispute` was missing auth middleware - hotfix applied by Vincent
 
 **SystemTask Demo (Yang):**
 - Admin can create a SystemTask via `POST /admin/system-tasks`
@@ -107,8 +107,8 @@
 - ✅ P2P escrow system fully functional (create, apply, complete, dispute)
 - ✅ SystemTask browsing and application working
 - ✅ Redis caching implemented on 4 key endpoints
-- ⚠️ Missing auth middleware on one dispute route — caught in review; need stricter pre-merge checklist
-- ⚠️ Community Task page UI is still basic — Musa to polish in Sprint 7
+- ⚠️ Missing auth middleware on one dispute route - caught in review; need stricter pre-merge checklist
+- ⚠️ Community Task page UI is still basic - Musa to polish in Sprint 7
 
 ### Action Items
 
