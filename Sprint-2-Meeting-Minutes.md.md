@@ -41,7 +41,7 @@
 | Action | Owner | Due |
 |---|---|---|
 | Push `.env.example` for backend and frontend | Yang | 1 Apr |
-| Configure ESLint + Prettier in both frontend and backend | Vincent | 1 Apr |
+| Configure Checks for both frontend and backend | Vincent | 1 Apr |
 | Implement React Router with page stubs (Landing, Dashboard, Profile, Focus) | Manu, Musa | 3 Apr |
 | Build global CSS design system (colours, fonts, spacing tokens) | Aidil | 3 Apr |
 
@@ -87,7 +87,7 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Complete ESLint configuration | Vincent | 3 Apr |
+| Complete configuration checks | Vincent | 3 Apr |
 | Begin User Mongoose model | Vincent | 5 Apr |
 | Sketch Login/Register page designs | Manu | 5 Apr |
 | Write seeder script outline (pet species list) | Tao | 5 Apr |
