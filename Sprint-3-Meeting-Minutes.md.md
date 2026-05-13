@@ -16,7 +16,7 @@
 
 ### Agenda
 1. Review auth backend progress
-2. Demo backend endpoints with Postman/Insomnia
+2. Demo backend endpoints with Postman
 3. Discuss AuthContext design
 4. Seeder script status
 
