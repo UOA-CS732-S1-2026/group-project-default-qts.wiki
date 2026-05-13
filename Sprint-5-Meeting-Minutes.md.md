@@ -110,7 +110,7 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Fix pet animation state reset on evolution | Aidil | 26 Apr |
+| Fix pet animation state reset on evolution | Aidil| 26 Apr |
 | Add pulse animation to pet during Focus Mode | Aidil | 26 Apr |
 | Add sort by dueDate to task list | Manu | 26 Apr |
 | Research P2P task escrow model design | Yang | 26 Apr |
