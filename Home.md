@@ -17,7 +17,6 @@ Welcome to the official project wiki for **GrowFriend**, a gamified productivity
 | [Sprint 7 Meeting Minutes](./Sprint-7-Meeting-Minutes.md) | Week 7: Integration & Testing (4 May - 10 May) |
 | [Sprint 8 Meeting Minutes](./Sprint-8-Meeting-Minutes.md) | Week 8: Deployment & Final Polish (11 May - 17 May) |
 
-Development work was organised mainly around two working groups: the Frontend Group and the Backend Group. Individual members contributed across different areas during integration, testing, and bug fixing depending on availability and project needs.
 ---
 
 ## 👥 Team Members
@@ -30,6 +29,8 @@ Development work was organised mainly around two working groups: the Frontend Gr
 | Yang Wu | ywu329 | Frontend |
 | Vincent Chen | kche264 | Backend |
 | Tao Zhang | tzha210 | Backend |
+
+Development work was organised mainly around two working groups: the Frontend Group and the Backend Group. Individual members contributed across different areas during integration, testing, and bug fixing depending on availability and project needs.
 
 ---
 
