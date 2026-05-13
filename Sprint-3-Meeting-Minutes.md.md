@@ -1,14 +1,14 @@
-# Sprint 3 Meeting Minutes — Auth & Core Dashboard MVP
+# Sprint 3 Meeting Minutes - Auth & Core Dashboard MVP
 
-**Sprint Duration:** 6 April – 12 April 2026  
+**Sprint Duration:** 6 April - 12 April 2026  
 **Sprint Goal:** Deliver working user authentication (register/login/JWT), a protected Dashboard layout, and the User Profile page.
 
 ---
 
-## Meeting 3.1 — Auth Progress Check
+## Meeting 3.1 - Auth Progress Check
 
 **Date:** Tuesday, 7 April 2026  
-**Time:** 3:00 PM – 4:00 PM  
+**Time:** 3:00 PM - 4:00 PM  
 **Location:** Discord Voice Channel  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** Vincent  
@@ -34,7 +34,7 @@
 - **Tao** confirmed seeder script outline:
   - 6 NZ-native pet species (Kiwi, Kea, Tuatara, Weta, Pukeko, Fantail)
   - Each species has Egg / Kid / Adult stages with corresponding XP thresholds
-- **Aidil** raised concern about consistent button and card styles across pages — agreed to define reusable `.btn`, `.card`, `.modal-overlay` classes in global CSS
+- **Aidil** raised concern about consistent button and card styles across pages - agreed to define reusable `.btn`, `.card`, `.modal-overlay` classes in global CSS
 
 ### Action Items
 
@@ -48,7 +48,7 @@
 
 ---
 
-## Meeting 3.2 — Sprint 3 Review & Frontend Integration
+## Meeting 3.2 - Sprint 3 Review & Frontend Integration
 
 **Date:** Friday, 10 April 2026  
 **Time:** 2:00 PM – 3:30 PM  
@@ -69,14 +69,14 @@
 - Manu demonstrated complete register → login → dashboard navigation flow
 - JWT stored in `localStorage`; protected routes redirect unauthenticated users to `/login`
 - Dashboard layout visible: sidebar with nav links, top stats bar (coin balance, pet level)
-- Profile page accessible from sidebar — Vincent's PUT endpoint working for username update
+- Profile page accessible from sidebar - Vincent's PUT endpoint working for username update
 
 **Retrospective:**
 - ✅ Auth backend & JWT middleware delivered on time
 - ✅ AuthContext and Axios interceptor working well
-- ⚠️ Dashboard layout is a placeholder — pet view component not yet built
+- ⚠️ Dashboard layout is a placeholder - pet view component not yet built
 - ⚠️ `npm run seed` must be run manually before any pet adoption; need to document this in README
-- 💡 Aidil suggested moving all colour/font tokens to CSS custom properties (`:root`) rather than repeated inline values — **agreed**
+- 💡 Aidil suggested moving all colour/font tokens to CSS custom properties (`:root`) rather than repeated inline values - **agreed**
 
 **Sprint 4 Planning:**
 - Tao to build all pet, store, and inventory Mongoose models and API routes
