@@ -136,14 +136,16 @@
 - All 6 members contributed meaningfully to both frontend and backend layers
 - Git commit history reflects distributed, consistent contributions throughout the 8-week sprint cycle
 
-### Final Action Items
+### Final Bug Fixes and Polish Based on Recent Commits
 
-| Action | Owner | Status |
-|---|---|---|
-| Verify all CI/CD pipelines (GitHub Actions if set up) | Vincent | ✅ |
-| Final commit of Wiki and README | Musa, Manu | ✅ |
-| Ensure `npm run seed` instructions are clear in README | Manu | ✅ |
-| Final tag/release on GitHub (`v1.0.0`) | Vincent | ✅ |
+| Area | Issue / Improvement | Evidence from Commit History | Status |
+|---|---|---|---|
+| Inventory UI | Inventory modal rendering issue on iOS / narrow screens | `fix ios rendering wrong inventory`, PR #113 / #114 | Fixed |
+| Inventory CSS cleanup | Removed obsolete `InventoryModalOldOne.css` after replacement CSS was confirmed | PR #115 | Fixed |
+| Random egg unlock rule | Prevented users from purchasing a new random egg before having a max-level / growth-ready pet | PR #109, `Fix the issue that user should not purchase new egg before one max-level-growthpoint pet` | Fixed |
+| Dashboard shortcuts | Adjusted tooltip appearance for store/inventory dashboard icons | `adjust the tooltip for dashboard shortcuts` | Fixed |
+| Redis documentation | Redis setup instructions and README documentation refined | `minor change in the redis setup`, `added redis instructions` | Updated |
+| Tests | Added more tests after frontend bug fixes | `Added more tests for the updated frontend after bug fix` | Updated |
 
 ---
 
