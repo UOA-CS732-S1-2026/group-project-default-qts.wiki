@@ -33,7 +33,7 @@
 - Pet visually moves across a horizontal progress track as time elapses (percentage-based position)
 - On timer completion: trigger `POST /focus/complete` → awards 10 coins
 - **Decision:** Break mode (5 min) is optional; leave it for a stretch goal
-- Musa shared Figma sketch of Focus Mode - approved by team
+- Yang shared Figma sketch of Focus Mode - approved by team
 
 **Personal Tasks / MyTask (Musa+ Vincent):**
 - Simple CRUD: create task (title, dueDate, priority), mark complete, delete
