@@ -1,14 +1,14 @@
-# Sprint 1 Meeting Minutes — Planning & Scope Definition
+# Sprint 1 Meeting Minutes - Planning & Scope Definition
 
-**Sprint Duration:** 23 March – 29 March 2026  
+**Sprint Duration:** 23 March - 29 March 2026  
 **Sprint Goal:** Align on project scope, finalise tech stack, set up project infrastructure, and assign roles.
 
 ---
 
-## Meeting 1.1 — Project Kickoff
+## Meeting 1.1 - Project Kickoff
 
 **Date:** Tuesday, 24 March 2026  
-**Time:** 3:00 PM – 4:00 PM  
+**Time:** 3:00 PM - 4:00 PM  
 **Location:** Discord Voice Channel  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** Vincent (Git Workflow Coordinator)  
@@ -24,9 +24,9 @@
 
 - Team introduced themselves and discussed background experience (React, Node.js, MongoDB)
 - Brainstormed multiple ideas: recipe sharing app, study buddy tool, and a gamified task manager
-- **Decision:** Proceed with a gamified productivity app with virtual pets — working name "GrowFriend"
+- **Decision:** Proceed with a gamified productivity app with virtual pets - working name "GrowFriend"
 - Core idea: users earn coins by completing tasks and Pomodoro sessions, and spend coins to evolve virtual pets
-- Discussed whether to use Next.js or Vite+React — opted for **React + Vite** for simpler setup and faster HMR
+- Discussed whether to use Next.js or Vite+React - opted for **React + Vite** for simpler setup and faster HMR
 - **Decision:** Backend will use **Node.js + Express + MongoDB Atlas** with JWT-based auth
 
 ### Action Items
@@ -40,10 +40,10 @@
 
 ---
 
-## Meeting 1.2 — Scope Finalisation & Role Assignment
+## Meeting 1.2 - Scope Finalisation & Role Assignment
 
 **Date:** Friday, 27 March 2026  
-**Time:** 2:00 PM – 3:30 PM  
+**Time:** 2:00 PM - 3:30 PM  
 **Location:** University of Auckland Library, Level 2  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** Manu  
@@ -68,7 +68,7 @@
   - Community tasks (SystemTask & P2P)
 - **Stretch goals:** Redis caching, dispute system, admin panel
 - Roles assigned (see Task Breakdown document)
-- **Decision:** Two meetings per week — mid-week check-in (Tue/Wed) and end-of-week review (Thu/Fri)
+- **Decision:** Two meetings per week - mid-week check-in (Tue/Wed) and end-of-week review (Thu/Fri)
 - Vincent demonstrated GitHub Projects board setup
 - Agreed on branch naming convention: `feature/<name>`, `fix/<name>`, `test/<name>`
 - **Decision:** PRs require at least one reviewer approval before merging to `main`
@@ -85,4 +85,4 @@
 
 ---
 
-*Next Sprint: [Sprint 2 — Project Skeleton & Environment Setup](./Sprint-2-Meeting-Minutes.md)*
+*Next Sprint: [Sprint 2 - Project Skeleton & Environment Setup](./Sprint-2-Meeting-Minutes.md)*
