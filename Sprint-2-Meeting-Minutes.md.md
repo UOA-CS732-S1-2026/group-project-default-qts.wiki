@@ -1,7 +1,7 @@
 # Sprint 2 Meeting Minutes - Project Skeleton & Environment Setup
 
 **Sprint Duration:** 30 March - 5 April 2026  
-**Sprint Goal:** Bootstrap both frontend and backend projects, establish shared development environment, and define the folder/component architecture.
+**Sprint Goal:** Bootstrap the frontend and backend projects, establish the shared development environment, and define the initial folder and integration structure.
 
 ---
 
@@ -16,34 +16,44 @@
 
 ### Agenda
 1. Confirm each member has Node.js and Git configured correctly
-2. Walk through the bootstrapped repo structure
-3. Agree on shared coding conventions (ESLint, Prettier)
-4. Discuss folder structure for frontend and backend
+2. Walk through the initial repository structure
+3. Agree on shared coding conventions
+4. Discuss frontend and backend folder structure
 
 ### Discussion Notes
 
-- Manu confirmed the **React + Vite** project was bootstrapped and pushed to `main`
-- Vincent confirmed the **Express** server scaffold was pushed with a working `app.js` and health-check route `/api/health`
-- Tao confirmed MongoDB Atlas cluster is running; `.env.example` committed (no secrets)
-- Discussed folder structure for frontend:
+- The team confirmed that all members could clone the repository and run the project locally.
+- The **Frontend Group** confirmed that the React + Vite project had been bootstrapped.
+- The **Backend Group** confirmed that the Express backend scaffold had been created with an initial server entry file and basic health-check route.
+- MongoDB Atlas setup was discussed, including the use of `.env` files for local configuration.
+- The team agreed that `.env.example` files should be committed, but real secrets should never be pushed to GitHub.
+- Discussed initial frontend folder structure:
   - `src/components/` - reusable UI components
   - `src/pages/` - top-level page components
-  - `src/context/` - React Context providers (Auth, Tasks, Pomodoro)
+  - `src/context/` - React Context providers
   - `src/hooks/` - custom hooks
-  - `src/services/` - API fetch wrappers
+  - `src/services/` - API request wrappers
   - `src/utils/` - helper functions
-- **Decision:** Use **CSS Modules** alongside global CSS design tokens; avoid Tailwind
-- Agreed to use **Axios** in the frontend for API calls
-- **Issue raised:** Aidil noted that Framer Motion version must be pinned to avoid breaking changes - agreed to use `framer-motion@11`
+- Discussed initial backend folder structure:
+  - `controllers/` - request handling logic
+  - `routes/` - Express route definitions
+  - `models/` - Mongoose schemas and models
+  - `middleware/` - authentication and error handling middleware
+  - `config/` - database and environment configuration
+- **Decision:** Use React Router for page navigation.
+- **Decision:** Use Axios or shared API service functions for frontend-backend requests.
+- **Decision:** Use global CSS design tokens and component-level CSS files to keep styling consistent.
+- **Decision:** Avoid Tailwind to reduce setup complexity and keep the visual style consistent across the team.
 
 ### Action Items
 
 | Action | Owner | Due |
 |---|---|---|
-| Push `.env.example` for backend and frontend | Yang | 1 Apr |
-| Configure Checks for both frontend and backend | Vincent | 1 Apr |
-| Implement React Router with page stubs (Landing, Dashboard, Profile, Focus) | Manu, Musa | 3 Apr |
-| Build global CSS design system (colours, fonts, spacing tokens) | Aidil | 3 Apr |
+| Push `.env.example` files for frontend and backend | Backend Group | 1 Apr |
+| Configure basic linting and formatting rules | Vincent | 1 Apr |
+| Implement React Router with page stubs for Landing, Dashboard, Profile, and Focus | Frontend Group | 3 Apr |
+| Build initial global CSS design tokens for colours, fonts, and spacing | Frontend Group | 3 Apr |
+| Confirm MongoDB Atlas connection works locally | Backend Group | 3 Apr |
 
 ---
 
@@ -57,40 +67,51 @@
 **Minutes Taken By:** Musa
 
 ### Agenda
-1. Sprint 2 progress check
-2. Demo of current repo state
-3. Sprint 3 planning (auth + dashboard MVP)
-4. Identify dependencies & risks
+1. Review Sprint 2 progress
+2. Demo the current repository state
+3. Plan Sprint 3 auth and dashboard work
+4. Identify dependencies and risks
 
 ### Discussion Notes
 
 **Sprint 2 Progress:**
-- ✅ Vite React app bootstrapped with React Router - Manu
-- ✅ Express server with health check route - Vincent
-- ✅ MongoDB connection via Mongoose with `.env` config - Tao
-- ✅ Page stubs created (Landing, Dashboard, Profile, Focus) - Manu, Musa
-- ✅ Global CSS design tokens committed (warm earthy palette inspired by NZ native fauna) - Aidil
-- 🔄 ESLint config still in progress - Vincent (will complete today)
+- React + Vite frontend was successfully bootstrapped.
+- React Router page stubs were created for the main planned pages.
+- Express backend scaffold was created with a basic server entry point.
+- MongoDB Atlas connection was tested through Mongoose using local environment variables.
+- `.env.example` files were prepared to document required environment variables.
+- Initial frontend and backend folder structures were agreed.
+- Global CSS design tokens were started for consistent colours, spacing, and layout.
 
 **Sprint 3 Planning:**
-- Priority: get login/register working end-to-end before anything else
-- Vincent to own the entire auth backend (User model, `/auth/register`, `/auth/login`, JWT middleware)
-- Manu to build Login/Register UI, AuthContext, and the Dashboard layout
-- Musa to build User Profile page UI
-- Tao to write seeder scripts for pet species and store items
+- Priority for Sprint 3 is to make login/register work end-to-end.
+- Backend Group will focus on:
+  - User model
+  - Register/login routes
+  - JWT authentication middleware
+  - Basic user/profile route
+- Frontend Group will focus on:
+  - Login and Register pages
+  - AuthContext or equivalent auth state handling
+  - Protected route behaviour
+  - Initial Dashboard layout
+- Seed data planning was discussed for pet species and store items, because later pet adoption and store flows depend on stable starter data.
 
-**Risks identified:**
-- JWT token expiry handling on frontend - Manu to add an Axios interceptor for 401 errors
-- Need to decide password hashing library: agreed on **bcrypt** (not bcryptjs, for Node.js native bindings)
+**Risks Identified:**
+- JWT token handling needs to be consistent between frontend and backend.
+- Environment variables may cause local setup issues if not documented clearly.
+- Frontend may initially rely on mock data until backend endpoints are available.
+- Pet species and store item seed data must be created before Sprint 4 integration.
 
 ### Action Items
 
 | Action | Owner | Due |
 |---|---|---|
-| Complete configuration checks | Vincent | 3 Apr |
-| Begin User Mongoose model | Vincent | 5 Apr |
-| Sketch Login/Register page designs | Manu | 5 Apr |
-| Write seeder script outline (pet species list) | Tao | 5 Apr |
+| Complete basic linting/formatting setup | Vincent | 3 Apr |
+| Begin User Mongoose model and auth route planning | Backend Group | 5 Apr |
+| Sketch Login/Register page designs | Frontend Group | 5 Apr |
+| Draft seed data structure for pet species and store items | Backend Group | 5 Apr |
+| Prepare Sprint 3 task list for auth and dashboard integration | All members | 5 Apr |
 
 ---
 
