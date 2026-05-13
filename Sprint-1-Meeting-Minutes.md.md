@@ -11,7 +11,7 @@
 **Time:** 3:00 PM - 4:00 PM  
 **Location:** Discord Voice Channel  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
-**Facilitator:** Vincent (Git Workflow Coordinator)  
+**Facilitator:** Vincent  
 **Minutes Taken By:** Musa
 
 ### Agenda
@@ -44,7 +44,7 @@
 
 **Date:** Friday, 27 March 2026  
 **Time:** 2:00 PM - 3:30 PM  
-**Location:** University of Auckland Library, Level 2  
+**Location:** University of Auckland Library 
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** Manu  
 **Minutes Taken By:** Musa
