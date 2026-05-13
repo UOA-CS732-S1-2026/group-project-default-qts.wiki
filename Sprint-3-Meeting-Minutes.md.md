@@ -71,13 +71,6 @@
 - Dashboard layout visible: sidebar with nav links, top stats bar (coin balance, pet level)
 - Profile page accessible from sidebar - Vincent's PUT endpoint working for username update
 
-**Retrospective:**
-- ✅ Auth backend & JWT middleware delivered on time
-- ✅ AuthContext and Axios interceptor working well
-- ⚠️ Dashboard layout is a placeholder - pet view component not yet built
-- ⚠️ `npm run seed` must be run manually before any pet adoption; need to document this in README
-- 💡 Aidil suggested moving all colour/font tokens to CSS custom properties (`:root`) rather than repeated inline values - **agreed**
-
 **Sprint 4 Planning:**
 - Tao to build all pet, store, and inventory Mongoose models and API routes
 - Aidil to build all corresponding UI components (PetView, StoreModal, InventoryModal)
