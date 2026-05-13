@@ -11,8 +11,8 @@
 **Time:** 3:00 PM – 4:30 PM  
 **Location:** Discord Voice Channel  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
-**Facilitator:** Yang  
-**Minutes Taken By:** Musa
+**Facilitator:** Musa  
+**Minutes Taken By:** Yang
 
 ### Agenda
 1. Walk through P2P Task + Escrow design
@@ -38,7 +38,7 @@
 - Any user can "apply" (join) a system task; on admin approval, coins released
 - Simple state machine: `open → applied → approved`
 
-**Dispute Workflow (Musa + Vincent):**
+**Dispute Workflow (Musa + Tao):**
 - Either party can raise dispute within 24 hours of task marked complete
 - Admin sees dispute queue in admin panel (future stretch feature)
 - For MVP: admin can call `POST /admin/disputes/:id/resolve` directly
@@ -56,12 +56,12 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Implement `SystemTask` and `P2PTask` Mongoose models | Vincent| 30 Apr |
-| Implement `TaskEscrow` Mongoose model | Vincent | 30 Apr |
-| Implement SystemTask API (CRUD + apply workflow) | Vincent | 30 Apr |
+| Implement `SystemTask` and `P2PTask` Mongoose models | Yang| 30 Apr |
+| Implement `TaskEscrow` Mongoose model | Musa | 30 Apr |
+| Implement SystemTask API (CRUD + apply workflow) | Manu | 30 Apr |
 | Implement P2P Task API (create with escrow, apply, complete, dispute) | Vincent | 30 Apr |
 | Research Redis client setup for Node.js (`ioredis`) | Aidil| 29 Apr |
-| Begin Community Task page UI design | Musa | 30 Apr |
+| Begin Community Task page UI design | Tao | 30 Apr |
 
 ---
 
@@ -94,7 +94,7 @@
 - Users browse open tasks on Community page; can apply with one click
 - Admin approves → coins awarded ✅
 
-**Redis Caching (Yang):**
+**Redis Caching (Aidil):**
 - `ioredis` client connected to Redis Cloud
 - Dashboard aggregate endpoint: cache hit returning in ~8ms vs ~220ms uncached
 - Store items cache: TTL 300s, invalidated on `POST /store/purchase`
@@ -103,19 +103,12 @@
   - With Redis Cloud: 2k req/s, 2.5MB read (effective cache hit rate ~76%)
   - Local Docker Redis: 76k req/s (best case)
 
-**Retrospective:**
-- ✅ P2P escrow system fully functional (create, apply, complete, dispute)
-- ✅ SystemTask browsing and application working
-- ✅ Redis caching implemented on 4 key endpoints
-- ⚠️ Missing auth middleware on one dispute route - caught in review; need stricter pre-merge checklist
-- ⚠️ Community Task page UI is still basic - Musa to polish in Sprint 7
-
 ### Action Items
 
 | Action | Owner | Due |
 |---|---|---|
-| Fix and document Redis cache invalidation patterns | Yang | 3 May |
-| Polish Community Task page UI | Musa | 3 May |
+| Fix and document Redis cache invalidation patterns | Aidil | 3 May |
+| Polish Community Task page UI | Yang | 3 May |
 | Create P2P task creation modal UI | Musa | 3 May |
 | Add pre-merge checklist to PR template (auth middleware check) | Vincent | 3 May |
 | Begin writing Supertest API tests | Tao | 3 May |
