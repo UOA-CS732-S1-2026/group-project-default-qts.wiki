@@ -1,11 +1,11 @@
-# Sprint 5 Meeting Minutes — Core Gameplay Loop
+# Sprint 5 Meeting Minutes - Core Gameplay Loop
 
 **Sprint Duration:** 20 April – 26 April 2026  
-**Sprint Goal:** Complete the core gameplay loop — pet growth/evolution, Focus Mode (Pomodoro), and personal task management.
+**Sprint Goal:** Complete the core gameplay loop - pet growth/evolution, Focus Mode (Pomodoro), and personal task management.
 
 ---
 
-## Meeting 5.1 — Pet Growth & Focus Mode Planning
+## Meeting 5.1 - Pet Growth & Focus Mode Planning
 
 **Date:** Wednesday, 22 April 2026  
 **Time:** 3:00 PM – 4:30 PM  
@@ -33,7 +33,7 @@
 - Pet visually moves across a horizontal progress track as time elapses (percentage-based position)
 - On timer completion: trigger `POST /focus/complete` → awards 10 coins
 - **Decision:** Break mode (5 min) is optional; leave it for a stretch goal
-- Musa shared Figma sketch of Focus Mode — approved by team
+- Musa shared Figma sketch of Focus Mode - approved by team
 
 **Personal Tasks / MyTask (Manu + Vincent):**
 - Simple CRUD: create task (title, dueDate, priority), mark complete, delete
@@ -60,7 +60,7 @@
 
 ---
 
-## Meeting 5.2 — Sprint 5 Review & Animation Refinement
+## Meeting 5.2 - Sprint 5 Review & Animation Refinement
 
 **Date:** Friday, 24 April 2026  
 **Time:** 2:00 PM – 3:30 PM  
@@ -70,7 +70,7 @@
 **Minutes Taken By:** Musa
 
 ### Agenda
-1. Sprint 5 demo — Focus Mode, Personal Tasks, Evolution
+1. Sprint 5 demo - Focus Mode, Personal Tasks, Evolution
 2. Pet animation state refinement discussion
 3. Retrospective
 4. Sprint 6 preview (Community Features)
@@ -85,26 +85,26 @@
 
 **Personal Tasks Demo (Manu + Vincent):**
 - Task list renders on Dashboard; can add, complete (with ✓), and delete tasks
-- Coin balance updates on task complete — verified against backend
-- **Issue:** Task due dates are not sorted — will add sort by `dueDate` in next sprint
+- Coin balance updates on task complete - verified against backend
+- **Issue:** Task due dates are not sorted - will add sort by `dueDate` in next sprint
 
 **Evolution Demo (Aidil + Tao):**
 - Evolution button appears on PetView when pet is at level cap
 - Clicking triggers a confirmation modal, then calls `POST /pets/evolve`
 - Pet image changes to next stage (Kid or Adult assets)
-- **Issue:** After evolution, pet animation state was not resetting to `normal` — bug noted
+- **Issue:** After evolution, pet animation state was not resetting to `normal` - bug noted
 
 **Animation State Discussion (Aidil):**
 - Current animation states: `idle`, `eating`, `playing`, `sleeping`, `sad`
 - Removed `resting` and `greeting` states (unused)
 - Added `cracked-egg` animation for evolution transition
-- **Decision:** Emotion states (sad, sleeping) should persist across login/logout — tracked via backend flag
+- **Decision:** Emotion states (sad, sleeping) should persist across login/logout - tracked via backend flag
 
 **Retrospective:**
 - ✅ Focus Mode fully functional with coin reward
 - ✅ Personal task CRUD integrated end-to-end
-- ⚠️ Pet animation state reset on evolution is a bug — assigned to Aidil
-- ⚠️ Task list sorting not implemented — deferred to Sprint 6
+- ⚠️ Pet animation state reset on evolution is a bug - assigned to Aidil
+- ⚠️ Task list sorting not implemented - deferred to Sprint 6
 
 ### Action Items
 
