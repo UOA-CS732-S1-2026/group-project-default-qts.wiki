@@ -1,14 +1,14 @@
-# Sprint 8 Meeting Minutes — Deployment & Final Polish
+# Sprint 8 Meeting Minutes - Deployment & Final Polish
 
-**Sprint Duration:** 11 May – 17 May 2026  
+**Sprint Duration:** 11 May - 17 May 2026  
 **Sprint Goal:** Deploy the full application to production (Vercel + Render), complete final UI polish, finalise documentation, and prepare the project for submission.
 
 ---
 
-## Meeting 8.1 — Deployment Setup & Pre-Submission Checklist
+## Meeting 8.1 - Deployment Setup & Pre-Submission Checklist
 
 **Date:** Tuesday, 12 May 2026  
-**Time:** 3:00 PM – 4:30 PM  
+**Time:** 3:00 PM - 4:30 PM  
 **Location:** Discord Voice Channel  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** Yang  
@@ -36,9 +36,9 @@
   - Already provisioned in Sprint 6; `REDIS_URL` pointing to Redis Cloud instance in production
 
 **Environment Variable Audit:**
-- All secrets confirmed in Render and Vercel dashboards — no secrets in codebase
+- All secrets confirmed in Render and Vercel dashboards - no secrets in codebase
 - `.env.example` files up to date for both frontend and backend
-- `npm run seed` must be run once against the production Atlas DB — Yang to run after Render deploy
+- `npm run seed` must be run once against the production Atlas DB - Yang to run after Render deploy
 
 **Final Bug List:**
 | Bug | Severity | Owner | Status |
@@ -72,7 +72,7 @@
 
 ---
 
-## Meeting 8.2 — Final Review & Project Submission
+## Meeting 8.2 - Final Review & Project Submission
 
 **Date:** Thursday, 15 May 2026  
 **Time:** 3:00 PM – 5:00 PM  
@@ -91,9 +91,9 @@
 ### Discussion Notes
 
 **Deployment Confirmation:**
-- **Frontend:** https://growfriend-project.vercel.app/ — live and accessible ✅
-- **Backend:** https://growfriend-api.onrender.com/ — live (free tier cold start ~30s) ✅
-- `npm run seed` run successfully on production Atlas — all pet species and store items seeded ✅
+- **Frontend:** https://growfriend-project.vercel.app/ - live and accessible ✅
+- **Backend:** https://growfriend-api.onrender.com/ - live (free tier cold start ~30s) ✅
+- `npm run seed` run successfully on production Atlas - all pet species and store items seeded ✅
 - All environment variables confirmed correct in both platforms ✅
 
 **Final Demo Walkthrough:**
@@ -110,7 +110,7 @@
   10. Pet hits evolution cap (Level 4) → evolution modal → pet evolves to Kid stage ✅
 
 **README & Wiki Review:**
-- Manu walked through README sections — all links, commands, and feature descriptions verified
+- Manu walked through README sections - all links, commands, and feature descriptions verified
 - Musa confirmed all 8 sprint meeting minutes committed to `Wiki/` folder
 - Task breakdown document covers all sprints and assignees
 
@@ -122,7 +122,7 @@
 | Mobile layout issue | ✅ Fixed |
 | P2P task pagination | ✅ Fixed |
 
-**Final Retrospective — What We Learned:**
+**Final Retrospective - What We Learned:**
 
 | Category | Notes |
 |---|---|
