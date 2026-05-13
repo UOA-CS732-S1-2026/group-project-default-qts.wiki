@@ -43,10 +43,10 @@
 **Final Bug List:**
 | Bug | Severity | Owner | Status |
 |---|---|---|---|
-| Pet state resets to `normal` on page hard refresh | Medium | Aidil | 🔄 In Progress |
-| Coin balance sometimes shows stale value after Pomodoro | Low | Manu | 🔄 In Progress |
-| P2P task list doesn't paginate (performance for large sets) | Low | Yang | ⏳ Deferred (post-submission) |
-| Mobile layout breaks below 768px | Low | Aidil | 🔄 In Progress |
+| Pet state resets to `normal` on page hard refresh | Medium | Aidil | ✅ Fixed |
+| Coin balance sometimes shows stale value after Pomodoro | Low | Manu | ✅ Fixed |
+| P2P task list doesn't paginate (performance for large sets) | Low | Yang | ✅ Fixed |
+| Mobile layout issue | Low | Tao | ✅ Fixed |
 
 **Submission Checklist Reviewed:**
 - ✅ Working deployed app (Vercel + Render)
@@ -119,7 +119,7 @@
 |---|---|
 | Pet state hard refresh bug | ✅ Fixed |
 | Coin balance stale after Pomodoro | ✅ Fixed |
-| Mobile layout at 768px | ✅ Fixed |
+| Mobile layout issue | ✅ Fixed |
 | P2P task pagination | ✅ Fixed |
 
 **Final Retrospective — What We Learned:**
