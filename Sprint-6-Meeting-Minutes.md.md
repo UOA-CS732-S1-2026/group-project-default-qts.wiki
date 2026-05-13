@@ -22,7 +22,7 @@
 
 ### Discussion Notes
 
-**P2P Task & Escrow (Yang):**
+**P2P Task & Escrow (Musa):**
 - When a user creates a P2P task, coins are automatically locked in a `TaskEscrow` record
 - Escrow states: `pending → assigned → completed → released` (and `disputed` branch)
 - On task creator approval of completion: coins transfer from escrow to assignee
@@ -33,17 +33,17 @@
 - **Decision:** Use a Mongoose transaction to atomically deduct coins from creator AND create escrow record
 - Tao raised: what if creator has insufficient coins? → Pre-check balance before transaction; return 400 if insufficient
 
-**SystemTask (Yang):**
+**SystemTask (Musa):**
 - Admin-created tasks with fixed coin rewards and a deadline
 - Any user can "apply" (join) a system task; on admin approval, coins released
 - Simple state machine: `open → applied → approved`
 
-**Dispute Workflow:**
+**Dispute Workflow (Musa + Vincent):**
 - Either party can raise dispute within 24 hours of task marked complete
 - Admin sees dispute queue in admin panel (future stretch feature)
 - For MVP: admin can call `POST /admin/disputes/:id/resolve` directly
 
-**Redis Caching Strategy (Yang):**
+**Redis Caching Strategy (Aidil):**
 - Target endpoints for caching:
   1. `GET /dashboard/aggregate` (heavy DB join)
   2. `GET /pets/active` (frequent poll)
@@ -56,7 +56,7 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Implement `SystemTask` and `P2PTask` Mongoose models | Musa | 30 Apr |
+| Implement `SystemTask` and `P2PTask` Mongoose models | Vincent| 30 Apr |
 | Implement `TaskEscrow` Mongoose model | Vincent | 30 Apr |
 | Implement SystemTask API (CRUD + apply workflow) | Vincent | 30 Apr |
 | Implement P2P Task API (create with escrow, apply, complete, dispute) | Vincent | 30 Apr |
