@@ -77,13 +77,13 @@
 
 ### Discussion Notes
 
-**Focus Mode Demo (Musa):**
+**Focus Mode Demo (Manu):**
 - 25-minute countdown timer functional
 - Pet sprite moves smoothly across the progress track
 - On completion: coin balance updates without page reload (via context refetch)
 - Team approved the design; minor feedback: add a subtle pulse animation to the pet sprite during focus
 
-**Personal Tasks Demo (Manu + Vincent):**
+**Personal Tasks Demo (Musa+ Vincent):**
 - Task list renders on Dashboard; can add, complete (with ✓), and delete tasks
 - Coin balance updates on task complete - verified against backend
 - **Issue:** Task due dates are not sorted - will add sort by `dueDate` in next sprint
