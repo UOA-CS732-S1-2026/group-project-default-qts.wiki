@@ -42,10 +42,10 @@
 | Action | Owner | Due |
 |---|---|---|
 | Implement Pet API routes (adopt, fetch active, feed) | Tao | 16 Apr |
-| Implement Store API routes (fetch all, purchase with transaction) | Tao | 16 Apr |
-| Implement Inventory API routes (fetch, use item) | Tao | 16 Apr |
+| Implement Store API routes (fetch all, purchase with transaction) | Vincent | 16 Apr |
+| Implement Inventory API routes (fetch, use item) | Manu | 16 Apr |
 | Review Mongoose transaction implementation | Vincent | 17 Apr |
-| Begin PetView animation component with Framer Motion | Aidil | 16 Apr |
+| Begin PetView animation component with Framer Motion | Yang | 16 Apr |
 
 ---
 
@@ -77,20 +77,15 @@
 - **Integration issue found:** Frontend `services/petService.js` was sending wrong endpoint path (`/pet/active` vs `/pets/active`)
   - Fixed immediately during meeting
 
-**Retrospective:**
-- ✅ All Mongoose models and API routes completed on time
-- ✅ PetView, StoreModal, InventoryModal UI components built
-- ⚠️ Integration testing revealed two endpoint path mismatches - agreed to add a shared `constants/apiRoutes.js` file to avoid future drift
-- 💡 Yang suggested starting Redis caching research this sprint as a stretch goal
 
 ### Action Items
 
 | Action | Owner | Due |
 |---|---|---|
 | Create `constants/apiRoutes.js` with all endpoint paths | Vincent | 18 Apr |
-| Integrate PetView + StoreModal + InventoryModal into Dashboard | Manu, Aidil | 19 Apr |
-| Wire pet adoption flow (species selection → first pet) | Aidil, Tao | 19 Apr |
-| Research Redis integration options for later sprint | Yang | 19 Apr |
+| Integrate PetView + StoreModal + InventoryModal into Dashboard | Manu, Musa | 19 Apr |
+| Wire pet adoption flow (species selection → first pet) | Yang, Tao | 19 Apr |
+| Research Redis integration options for later sprint | Aidil | 19 Apr |
 
 ---
 
