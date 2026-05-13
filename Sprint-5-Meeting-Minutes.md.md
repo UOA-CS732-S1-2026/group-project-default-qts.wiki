@@ -33,7 +33,7 @@
 - Pet visually moves across a horizontal progress track as time elapses (percentage-based position)
 - On timer completion: trigger `POST /focus/complete` → awards 10 coins
 - **Decision:** Break mode (5 min) is optional; leave it for a stretch goal
-- Yang shared Figma sketch of Focus Mode - approved by team
+- Musa shared Figma sketch of Focus Mode - approved by team
 
 **Personal Tasks / MyTask (Musa+ Vincent):**
 - Simple CRUD: create task (title, dueDate, priority), mark complete, delete
@@ -41,7 +41,7 @@
 - `TaskContext` to manage global task list; avoids prop-drilling
 - **Decision:** Task completion coin reward handled in backend to prevent client-side tampering
 
-**Coin Reward System(Vincent):**
+**Coin Reward System(Yang):**
 - Feed pet: no coins (costs coins via store purchase)
 - Complete personal task: +5 coins
 - Complete Pomodoro session: +10 coins
@@ -51,7 +51,7 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Implement pet XP & level-up logic in `petController.js` | Tao | 23 Apr |
+| Implement pet XP & level-up logic in `petController.js` | Aidil | 23 Apr |
 | Implement `POST /pets/evolve` with stage transition | Tao | 23 Apr |
 | Build Focus Mode UI (progress track, timer, pet sprite) | Manu | 24 Apr |
 | Build `POST /focus/complete` API (coin reward) | Yang | 24 Apr |
@@ -66,7 +66,7 @@
 **Time:** 2:00 PM – 3:30 PM  
 **Location:** University of Auckland Library, Level 2  
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
-**Facilitator:** Manu  
+**Facilitator:** Aidil  
 **Minutes Taken By:** Musa
 
 ### Agenda
@@ -94,27 +94,21 @@
 - Pet image changes to next stage (Kid or Adult assets)
 - **Issue:** After evolution, pet animation state was not resetting to `normal` - bug noted
 
-**Animation State Discussion (Aidil):**
+**Animation State Discussion (Yang):**
 - Current animation states: `idle`, `eating`, `playing`, `sleeping`, `sad`
 - Removed `resting` and `greeting` states (unused)
 - Added `cracked-egg` animation for evolution transition
 - **Decision:** Emotion states (sad, sleeping) should persist across login/logout - tracked via backend flag
-
-**Retrospective:**
-- ✅ Focus Mode fully functional with coin reward
-- ✅ Personal task CRUD integrated end-to-end
-- ⚠️ Pet animation state reset on evolution is a bug - assigned to Aidil
-- ⚠️ Task list sorting not implemented - deferred to Sprint 6
 
 ### Action Items
 
 | Action | Owner | Due |
 |---|---|---|
 | Fix pet animation state reset on evolution | Aidil| 26 Apr |
-| Add pulse animation to pet during Focus Mode | Aidil | 26 Apr |
+| Add pulse animation to pet during Focus Mode | Yang | 26 Apr |
 | Add sort by dueDate to task list | Manu | 26 Apr |
-| Research P2P task escrow model design | Yang | 26 Apr |
-| Plan community task page layout | Musa | 26 Apr |
+| Research P2P task escrow model design | Musa | 26 Apr |
+| Plan community task page layout | Vincent | 26 Apr |
 
 ---
 
