@@ -1,4 +1,4 @@
-# 📚 GrowFriend — Team DefaultQTs Wiki
+# 📚 GrowFriend - Team DefaultQTs Wiki
 
 Welcome to the official project wiki for **GrowFriend**, a gamified productivity web application developed by Team DefaultQTs for COMPSCI 732 (S1 2026).
 
@@ -8,14 +8,14 @@ Welcome to the official project wiki for **GrowFriend**, a gamified productivity
 
 | Document | Description |
 |---|---|
-| [Sprint 1 Meeting Minutes](./Sprint-1-Meeting-Minutes.md) | Week 1: Planning & Scope Definition (23 Mar – 29 Mar) |
-| [Sprint 2 Meeting Minutes](./Sprint-2-Meeting-Minutes.md) | Week 2: Project Skeleton & Environment Setup (30 Mar – 5 Apr) |
-| [Sprint 3 Meeting Minutes](./Sprint-3-Meeting-Minutes.md) | Week 3: Core MVP — Auth & Dashboard (6 Apr – 12 Apr) |
-| [Sprint 4 Meeting Minutes](./Sprint-4-Meeting-Minutes.md) | Week 4: Pet, Store & Inventory (13 Apr – 19 Apr) |
-| [Sprint 5 Meeting Minutes](./Sprint-5-Meeting-Minutes.md) | Week 5: Core Gameplay Loop (20 Apr – 26 Apr) |
-| [Sprint 6 Meeting Minutes](./Sprint-6-Meeting-Minutes.md) | Week 6: Community Features (27 Apr – 3 May) |
-| [Sprint 7 Meeting Minutes](./Sprint-7-Meeting-Minutes.md) | Week 7: Integration & Testing (4 May – 10 May) |
-| [Sprint 8 Meeting Minutes](./Sprint-8-Meeting-Minutes.md) | Week 8: Deployment & Final Polish (11 May – 17 May) |
+| [Sprint 1 Meeting Minutes](./Sprint-1-Meeting-Minutes.md) | Week 1: Planning & Scope Definition (23 Mar - 29 Mar) |
+| [Sprint 2 Meeting Minutes](./Sprint-2-Meeting-Minutes.md) | Week 2: Project Skeleton & Environment Setup (30 Mar - 5 Apr) |
+| [Sprint 3 Meeting Minutes](./Sprint-3-Meeting-Minutes.md) | Week 3: Core MVP - Auth & Dashboard (6 Apr - 12 Apr) |
+| [Sprint 4 Meeting Minutes](./Sprint-4-Meeting-Minutes.md) | Week 4: Pet, Store & Inventory (13 Apr - 19 Apr) |
+| [Sprint 5 Meeting Minutes](./Sprint-5-Meeting-Minutes.md) | Week 5: Core Gameplay Loop (20 Apr - 26 Apr) |
+| [Sprint 6 Meeting Minutes](./Sprint-6-Meeting-Minutes.md) | Week 6: Community Features (27 Apr - 3 May) |
+| [Sprint 7 Meeting Minutes](./Sprint-7-Meeting-Minutes.md) | Week 7: Integration & Testing (4 May - 10 May) |
+| [Sprint 8 Meeting Minutes](./Sprint-8-Meeting-Minutes.md) | Week 8: Deployment & Final Polish (11 May - 17 May) |
 
 ---
 
