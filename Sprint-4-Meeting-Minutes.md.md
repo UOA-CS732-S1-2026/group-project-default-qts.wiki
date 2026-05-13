@@ -1,11 +1,11 @@
-# Sprint 4 Meeting Minutes — Pet, Store & Inventory
+# Sprint 4 Meeting Minutes - Pet, Store & Inventory
 
 **Sprint Duration:** 13 April – 19 April 2026  
-**Sprint Goal:** Deliver the complete pet adoption, store purchase, and inventory feeding loop — fully integrated between frontend and backend.
+**Sprint Goal:** Deliver the complete pet adoption, store purchase, and inventory feeding loop - fully integrated between frontend and backend.
 
 ---
 
-## Meeting 4.1 — Backend Model Review
+## Meeting 4.1 - Backend Model Review
 
 **Date:** Tuesday, 14 April 2026  
 **Time:** 3:00 PM – 4:15 PM  
@@ -23,11 +23,11 @@
 ### Discussion Notes
 
 - **Tao** walked through the four new Mongoose schemas:
-  - `PetSpecies` — species metadata, stage definitions, XP thresholds per stage
-  - `UserPet` — user ↔ pet instance (activeXP, level, currentStage, stateFlags)
-  - `StoreItem` — item metadata (name, type, price, effect value, image key)
-  - `UserInventory` — user ↔ item collection (itemId, quantity)
-- **Discussion:** Store purchase must be atomic — deduct coins AND add item in a single operation or neither
+  - `PetSpecies` - species metadata, stage definitions, XP thresholds per stage
+  - `UserPet` - user ↔ pet instance (activeXP, level, currentStage, stateFlags)
+  - `StoreItem` - item metadata (name, type, price, effect value, image key)
+  - `UserInventory` - user ↔ item collection (itemId, quantity)
+- **Discussion:** Store purchase must be atomic - deduct coins AND add item in a single operation or neither
   - **Decision:** Use **Mongoose sessions and transactions** via `withTransaction()`
   - Vincent offered to review Tao's implementation for correctness
 - **API response shapes agreed:**
@@ -35,7 +35,7 @@
   - Store endpoints return: `{ items: [...] }` for GET, `{ newCoinBalance, updatedInventory }` for POST
 - **Pet evolution thresholds:** Level 4 → evolution from Egg to Kid; Level 9 → Kid to Adult
   - Growth "freezes" at cap; user must manually trigger evolution
-  - Yang asked how this is communicated to the user — **Decision:** badge/button appears on PetView card when evolution is available
+  - Yang asked how this is communicated to the user - **Decision:** badge/button appears on PetView card when evolution is available
 
 ### Action Items
 
@@ -49,7 +49,7 @@
 
 ---
 
-## Meeting 4.2 — Frontend Integration & Evolution Demo
+## Meeting 4.2 - Frontend Integration & Evolution Demo
 
 **Date:** Thursday, 17 April 2026  
 **Time:** 4:00 PM – 5:30 PM  
@@ -71,8 +71,8 @@
   - Animation states defined: `idle`, `eating`, `playing`, `sleeping`, `sad`
   - Pet image changes based on `species + stage + state` lookup key
 - `StoreModal` shows item grid with price tags; clicking an item opens a purchase confirmation dialog
-- `InventoryModal` shows owned items; Aidil noted the current "Feed" button design — **raised question:** should feeding require a confirmation step?
-  - **Decision:** Replace single-click feed button with double-click to feed (reduces accidental feeds) — to be implemented in a later sprint
+- `InventoryModal` shows owned items; Aidil noted the current "Feed" button design - **raised question:** should feeding require a confirmation step?
+  - **Decision:** Replace single-click feed button with double-click to feed (reduces accidental feeds) - to be implemented in a later sprint
 - Tao demoed all three API groups working in Insomnia; Mongoose transaction verified with Vincent
 - **Integration issue found:** Frontend `services/petService.js` was sending wrong endpoint path (`/pet/active` vs `/pets/active`)
   - Fixed immediately during meeting
@@ -80,7 +80,7 @@
 **Retrospective:**
 - ✅ All Mongoose models and API routes completed on time
 - ✅ PetView, StoreModal, InventoryModal UI components built
-- ⚠️ Integration testing revealed two endpoint path mismatches — agreed to add a shared `constants/apiRoutes.js` file to avoid future drift
+- ⚠️ Integration testing revealed two endpoint path mismatches - agreed to add a shared `constants/apiRoutes.js` file to avoid future drift
 - 💡 Yang suggested starting Redis caching research this sprint as a stretch goal
 
 ### Action Items
