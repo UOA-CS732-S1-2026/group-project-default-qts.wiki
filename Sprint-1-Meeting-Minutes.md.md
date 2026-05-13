@@ -25,7 +25,7 @@
 - Team introduced themselves and discussed background experience (React, Node.js, MongoDB)
 - Brainstormed multiple ideas: recipe sharing app, study buddy tool, and a gamified task manager
 - **Decision:** Proceed with a gamified productivity app with virtual pets - working name "GrowFriend"
-- Core idea: users earn coins by completing tasks and Pomodoro sessions, and spend coins to evolve virtual pets
+- Core idea: users earn coins by completing tasks and Focus Mode sessions, spend coins on store items, and use those items to grow and evolve virtual pets.
 - Discussed whether to use Next.js or Vite+React - opted for **React + Vite** for simpler setup and faster HMR
 - **Decision:** Backend will use **Node.js + Express + MongoDB Atlas** with JWT-based auth
 
