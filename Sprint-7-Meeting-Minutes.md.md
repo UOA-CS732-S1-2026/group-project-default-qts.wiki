@@ -22,7 +22,7 @@
 
 ### Discussion Notes
 
-**Testing Strategy (Tao):**
+**Testing Strategy (Vincent):**
 - **Frontend (Vitest):** Unit tests for utility functions, hook logic, and key component render tests
   - Targets: `useTaskManager`, `usePomodoroTimer`, `coinFormatter`, `AuthContext` token logic
 - **Backend (Supertest):** API integration tests using an in-memory MongoDB replica set
@@ -54,12 +54,12 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Implement `stateFlags` persistence for pet emotions | Aidil | 7 May |
+| Implement `stateFlags` persistence for pet emotions | Yang | 7 May |
 | Implement double-click feed confirmation in InventoryModal | Aidil | 7 May |
 | Write backend Supertest tests (auth, JWT middleware, escrow) | Tao, Vincent | 8 May |
-| Write frontend Vitest tests (hooks, utils, components) | Manu, Musa | 8 May |
-| Set up `MongoMemoryReplSet` test environment | Tao | 7 May |
-| Add toast notifications system (success/error feedback) | Manu | 8 May |
+| Write frontend Vitest tests (hooks, utils, components) | Tao, Vincent | 8 May |
+| Set up `MongoMemoryReplSet` test environment | Manu | 7 May |
+| Add toast notifications system (success/error feedback) | Musa | 8 May |
 
 ---
 
@@ -67,7 +67,7 @@
 
 **Date:** Friday, 8 May 2026  
 **Time:** 2:00 PM – 4:00 PM  
-**Location:** University of Auckland Library, Level 2  
+**Location:** University of Auckland Library
 **Attendees:** Musa, Aidil, Manu, Yang, Vincent, Tao  
 **Facilitator:** Vincent  
 **Minutes Taken By:** Musa
@@ -96,7 +96,7 @@
 - All tests passing ✅
 - Tao noted the `MongoMemoryReplSet` setup adds ~8 seconds to the backend test startup - acceptable
 
-**Animation State Persistence Demo (Aidil):**
+**Animation State Persistence Demo (Yang):**
 - Pet `stateFlags` (`{ isSad, isSleeping }`) now stored in `UserPet` document
 - On Dashboard mount, `GET /pets/active` returns `stateFlags` - frontend applies correct animation
 - Inactivity thresholds: 30 min → sad; 60 min → sleeping (tracked via `lastInteractionAt` timestamp)
@@ -108,31 +108,22 @@
 - Single-click highlights the item; double-click opens confirmation with pet and item summary
 - Accidental feed prevention working as intended ✅
 
-**Code Review Session (Vincent):**
+**Code Review Session (Manu):**
 - Reviewed and merged 4 open PRs:
-  - `feature/pet-state-persistence` (Aidil)
+  - `feature/pet-state-persistence` (Yang)
   - `feature/inventory-doubleclick-feed` (Aidil)
   - `test/backend-escrow` (Tao)
-  - `feature/toast-notifications` (Manu)
+  - `feature/toast-notifications` (Musa)
 - One PR (`test/frontend-vitest`) flagged for minor lint warning - fixed inline
-
-**Retrospective:**
-- ✅ 36 automated tests all passing
-- ✅ Pet animation persistence fixed and tested
-- ✅ Double-click feed flow implemented
-- ✅ Toast notifications added across all key actions
-- ⚠️ Redis load test needs to be run against the deployed Render backend - Yang to do in Sprint 8
-- 💡 Manu suggested adding a loading skeleton component instead of spinner - agreed for Sprint 8 polish
 
 ### Action Items
 
 | Action | Owner | Due |
 |---|---|---|
-| Finalise all outstanding PRs | Vincent | 10 May |
-| Run Redis load test against production Render backend | Yang | 10 May |
-| Update README with test commands and results | Tao | 10 May |
-| Begin Vercel/Render deployment setup | Yang | 10 May |
-| Final responsive layout pass on all pages | Aidil, Manu | 10 May |
+| Run Redis load test against production Render backend | Vincent | 10 May |
+| Update README with test commands and results | Manu | 10 May |
+| Begin Vercel/Render deployment setup | Aidil | 10 May |
+| Final responsive layout pass on all pages | Musa, Yang, Tao | 10 May |
 
 ---
 
