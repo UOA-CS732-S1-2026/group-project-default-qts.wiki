@@ -56,11 +56,11 @@
 
 | Action | Owner | Due |
 |---|---|---|
-| Implement `SystemTask` and `P2PTask` Mongoose models | Yang | 30 Apr |
-| Implement `TaskEscrow` Mongoose model | Yang | 30 Apr |
-| Implement SystemTask API (CRUD + apply workflow) | Yang | 30 Apr |
-| Implement P2P Task API (create with escrow, apply, complete, dispute) | Yang | 30 Apr |
-| Research Redis client setup for Node.js (`ioredis`) | Yang | 29 Apr |
+| Implement `SystemTask` and `P2PTask` Mongoose models | Musa | 30 Apr |
+| Implement `TaskEscrow` Mongoose model | Vincent | 30 Apr |
+| Implement SystemTask API (CRUD + apply workflow) | Vincent | 30 Apr |
+| Implement P2P Task API (create with escrow, apply, complete, dispute) | Vincent | 30 Apr |
+| Research Redis client setup for Node.js (`ioredis`) | Aidil| 29 Apr |
 | Begin Community Task page UI design | Musa | 30 Apr |
 
 ---
