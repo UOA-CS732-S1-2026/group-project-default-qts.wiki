@@ -53,9 +53,9 @@
 |---|---|---|
 | Implement pet XP & level-up logic in `petController.js` | Tao | 23 Apr |
 | Implement `POST /pets/evolve` with stage transition | Tao | 23 Apr |
-| Build Focus Mode UI (progress track, timer, pet sprite) | Musa | 24 Apr |
+| Build Focus Mode UI (progress track, timer, pet sprite) | Manu | 24 Apr |
 | Build `POST /focus/complete` API (coin reward) | Yang | 24 Apr |
-| Implement TaskContext and MyTask CRUD UI | Manu | 24 Apr |
+| Implement TaskContext and MyTask CRUD UI | Musa| 24 Apr |
 | Implement personal task API routes | Vincent | 24 Apr |
 
 ---
