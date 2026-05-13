@@ -1,1 +1,49 @@
-Welcome to the group-project-default-qts wiki!
+# 📚 GrowFriend — Team DefaultQTs Wiki
+
+Welcome to the official project wiki for **GrowFriend**, a gamified productivity web application developed by Team DefaultQTs for COMPSCI 732 (S1 2026).
+
+---
+
+## 📋 Wiki Contents
+
+| Document | Description |
+|---|---|
+| [Sprint 1 Meeting Minutes](./Sprint-1-Meeting-Minutes.md) | Week 1: Planning & Scope Definition (23 Mar – 29 Mar) |
+| [Sprint 2 Meeting Minutes](./Sprint-2-Meeting-Minutes.md) | Week 2: Project Skeleton & Environment Setup (30 Mar – 5 Apr) |
+| [Sprint 3 Meeting Minutes](./Sprint-3-Meeting-Minutes.md) | Week 3: Core MVP — Auth & Dashboard (6 Apr – 12 Apr) |
+| [Sprint 4 Meeting Minutes](./Sprint-4-Meeting-Minutes.md) | Week 4: Pet, Store & Inventory (13 Apr – 19 Apr) |
+| [Sprint 5 Meeting Minutes](./Sprint-5-Meeting-Minutes.md) | Week 5: Core Gameplay Loop (20 Apr – 26 Apr) |
+| [Sprint 6 Meeting Minutes](./Sprint-6-Meeting-Minutes.md) | Week 6: Community Features (27 Apr – 3 May) |
+| [Sprint 7 Meeting Minutes](./Sprint-7-Meeting-Minutes.md) | Week 7: Integration & Testing (4 May – 10 May) |
+| [Sprint 8 Meeting Minutes](./Sprint-8-Meeting-Minutes.md) | Week 8: Deployment & Final Polish (11 May – 17 May) |
+
+---
+
+## 👥 Team Members
+
+| Name | UPI | Primary Role |
+|---|---|---|
+| Musyafa Muhammad (Musa) | mmuh470 | Focus Mode & Profile UI, Wiki Owner |
+| Aidil Muslim | amus790 | Pet, Store & Inventory UI, UI Consistency Owner |
+| Manu R | msri874 | Auth & Dashboard UI, README Owner |
+| Yang Wu | ywu329 | Focus Mode & Community APIs, Deployment Owner |
+| Vincent Chen | kche264 | Auth, User & Dashboard APIs, Git Workflow Coordinator |
+| Tao Zhang | tzha210 | Pet, Store & Inventory APIs, Testing Coordinator |
+
+---
+
+## 🗓️ Meeting Cadence
+
+The team held **two meetings per week** throughout the project:
+- **Mid-week check-in** (typically Tuesday or Wednesday): progress updates, blocker identification, integration sync
+- **End-of-week review** (typically Thursday or Friday): sprint review, retrospective, next sprint planning
+
+All meetings were conducted via Discord voice channel or in-person at the University of Auckland library.
+
+---
+
+## 🔗 Project Links
+
+- **Live Frontend:** https://growfriend-project.vercel.app/
+- **Live Backend API:** https://growfriend-api.onrender.com/
+- **GitHub Repository:** https://github.com/UOA-CS732-S1-2026/group-project-default-qts
