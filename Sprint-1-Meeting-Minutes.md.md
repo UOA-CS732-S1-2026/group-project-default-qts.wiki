@@ -79,7 +79,7 @@
 |---|---|---|
 | Create GitHub Projects board with sprint columns | Vincent | 28 Mar |
 | Set up MongoDB Atlas cluster & share connection string template | Yang, Tao | 29 Mar |
-| Begin wireframe refinement for Landing & Dashboard | Manu, Aidil | 29 Mar |
+| Begin wireframe refinement for Landing & Dashboard | Manu, Aidil, Yang | 29 Mar |
 | Draft README outline with team info and tech stack | Manu | 29 Mar |
 | Write Sprint 1 meeting minutes to Wiki | Musa | 29 Mar |
 
