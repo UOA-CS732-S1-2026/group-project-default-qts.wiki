@@ -66,7 +66,7 @@
   - Focus Mode (Pomodoro timer with pet animation)
   - Virtual store & inventory
   - Community tasks (SystemTask & P2P)
-- **Stretch goals:** Redis caching, dispute system, admin panel
+- **Stretch goals:** Redis caching, dispute system
 - Roles assigned 
 - **Decision:** Two meetings per week - mid-week check-in (Tue/Wed) and end-of-week review (Thu/Fri)
 - The team agreed to organise development work into a Frontend Group and a Backend Group, with shared responsibility for integration, testing, and final bug fixing.
